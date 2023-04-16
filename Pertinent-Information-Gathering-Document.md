@@ -1,0 +1,5 @@
+|SL.NO|ELECTRICAL COMPONENTS|MECHANICAL COMPONENTS|MECHANISM\WORKING PRINCIPLE|LINK ATTACHMENT |                          
+|-----|---------------------|---------------------|---------------------------|---------------------|                                                                                                             
+|1.|arduino,servo motors,robot sheild ,10k pot| sticks, hot glue|potentiometer working principle|https://youtu.be/ADJGxOrEZAM |
+|2.|Arduino nano,servo motor x4, robotic arm, bluetooth adapter, power adapter 12volt | hot glue gun, sticks| electrical input engery|https://www.circuitstoday.com/simple-robotic-arm-project-using-arduino#:~:text=Arduino%20Robotic%20Arm%20Project%20%E2%80%93%20Circuit&text=of%20Arduino%20and%20the%20circuit,are%20connected%20to%20the%20servomotor.|
+|3.|4x high torque, 150rpm 24v dc motors,30rpm dc motors| tyres, gauge sheets, nuts and bolts|   |https://www.instructables.com/Hand-Mimicking-Robot/|                                                                      
